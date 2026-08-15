@@ -1,0 +1,14 @@
+print("HelloWorld")
+a=10
+b=20
+c=a
+a=b
+b=c
+print(a)
+print(b)
+print(type(20))
+print(type("name"))
+print(type(True))
+print(type(None))
+print(isinstance(a,int))
+print(isinstance(b,bool))
